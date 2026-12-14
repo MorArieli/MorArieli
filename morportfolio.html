@@ -3,149 +3,134 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Mor Arieli – Growth Marketing Manager</title>
+<title>Mor Arieli - AI Driven Marketing Manager</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{background:#060b16;color:#fff;font-family:'Open Sans',sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
-h1,h2,h3,.nav-logo,.section-title,.case-title,.blog-title,.video-title,.stat-num,.case-metric-val,.big-num{font-family:'Montserrat',sans-serif}
+h1,h2,h3,.nav-logo,.section-title,.case-title,.video-title,.case-metric-val{font-family:'Montserrat',sans-serif}
 
-/* CORE UI COMPONENT STYLES */
 .glass{background:rgba(255,255,255,0.05);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.13);position:relative;overflow:hidden}
 .glass::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(180deg,rgba(255,255,255,0.28) 0%,rgba(255,255,255,0.04) 50%,rgba(255,255,255,0.28) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-
 .btn-glass{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.08);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);border:1px solid rgba(255,255,255,0.18);color:#fff;padding:12px 28px;border-radius:999px;font-family:'Open Sans',sans-serif;font-weight:500;font-size:15px;cursor:pointer;text-decoration:none;transition:all .3s;position:relative;overflow:hidden}
 .btn-glass::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(180deg,rgba(255,255,255,0.4) 0%,rgba(255,255,255,0) 50%,rgba(255,255,255,0.4) 100%);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .btn-glass:hover{background:rgba(255,255,255,0.14);transform:translateY(-1px)}
-
 .btn-white{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#060b16;padding:12px 28px;border-radius:999px;font-family:'Open Sans',sans-serif;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;transition:all .3s;border:none}
 .btn-white:hover{background:#e8e8e8;transform:translateY(-1px)}
 
-/* HERO OPTIMIZED CROSS-DISSOLVE FADE EFFECT */
-.hero-title-container {
-  display: block;
-  width: 100%;
-  max-width: 1100px;
-  margin: 0 auto 28px;
-  padding: 0 20px;
-}
-h1 {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 700;
-  font-size: clamp(28px, 5vw, 68px); 
-  line-height: 1.2;
-  letter-spacing: -1.5px;
-  word-wrap: break-word;
-}
-#hero-cycle {
-  display: inline-block;
-  background: linear-gradient(135deg, #4a9eff, #a78bfa);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  transition: opacity 0.4s ease, filter 0.4s ease;
-  opacity: 1;
-  filter: blur(0px);
-}
-.hero-word-hidden {
-  opacity: 0 !important;
-  filter: blur(4px) !important;
-}
-
-#hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.55}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(6,11,22,0.3) 0%,rgba(6,11,22,0.1) 40%,rgba(6,11,22,0.85) 100%);z-index:1}
-#hero{position:relative}
-#hero>*:not(#hero-video):not(.hero-overlay){position:relative;z-index:2}
-
-/* DYNAMIC SCROLLSPY NAVIGATION */
-nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:calc(100% - 48px);max-width:1100px;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;border-radius:999px;transition:background 0.3s, border-color 0.3s}
+/* NAV */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:calc(100% - 48px);max-width:1100px;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;border-radius:999px}
 .nav-logo{font-family:'Montserrat',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.3px}
-.nav-links{display:flex;align-items:center;gap:4px}
-.nav-link{padding:8px 16px;border-radius:999px;color:rgba(255,255,255,0.65);font-size:13px;font-weight:400;text-decoration:none;transition:all .25s ease}
-.nav-link:hover{color:#fff;background:rgba(255,255,255,0.06)}
-.nav-link.active{color:#fff;background:rgba(255,255,255,0.13);font-weight:500;box-shadow:inset 0 1px 0 rgba(255,255,255,0.1)}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-link{padding:8px 14px;border-radius:999px;color:rgba(255,255,255,0.75);font-size:13px;font-weight:400;text-decoration:none;transition:all .2s}
+.nav-link:hover{color:#fff;background:rgba(255,255,255,0.08)}
 
 /* HERO */
 #hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 24px 80px;position:relative;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(74,158,255,0.14) 0%,transparent 70%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(167,139,250,0.09) 0%,transparent 60%),#060b16}
-.hero-sub{font-size:clamp(15px,2vw,17px);color:rgba(255,255,255,0.58);max-width:560px;margin:0 auto 48px;font-weight:300;line-height:1.75;font-family:'Open Sans',sans-serif}
+#hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.55}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(6,11,22,0.3) 0%,rgba(6,11,22,0.1) 40%,rgba(6,11,22,0.85) 100%);z-index:1}
+#hero>*:not(#hero-video):not(.hero-overlay):not(.scroll-hint){position:relative;z-index:2}
+h1{font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(42px,7vw,82px);line-height:1.05;letter-spacing:-2px;max-width:860px;margin-bottom:28px}
+#hero-cycle{display:inline-block;background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;position:relative;min-width:2px}
+#hero-cycle::after{content:'';position:absolute;right:-4px;top:8%;height:80%;width:3px;background:linear-gradient(135deg,#4a9eff,#a78bfa);border-radius:2px;animation:blink .8s steps(1) infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.hero-word-out{animation:wordOut .35s ease forwards}
+.hero-word-in{animation:wordIn .45s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes wordOut{0%{opacity:1;transform:translateY(0);filter:blur(0)}100%{opacity:0;transform:translateY(-18px);filter:blur(6px)}}
+@keyframes wordIn{0%{opacity:0;transform:translateY(22px);filter:blur(8px)}100%{opacity:1;transform:translateY(0);filter:blur(0)}}
+.hero-sub{font-size:clamp(15px,2vw,17px);color:rgba(255,255,255,0.58);max-width:560px;margin:0 auto 48px;font-weight:300;line-height:1.75}
 .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.scroll-hint{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,0.28);font-size:11px;letter-spacing:2px;text-transform:uppercase;font-family:'Open Sans',sans-serif}
+.scroll-hint{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,0.28);font-size:11px;letter-spacing:2px;text-transform:uppercase}
 .scroll-line{width:1px;height:44px;background:linear-gradient(to bottom,rgba(255,255,255,0.3),transparent);animation:sline 2s infinite}
 @keyframes sline{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-/* STRUCTURAL CONTAINERS */
+/* LAYOUT */
 .wrap{max-width:1100px;margin:0 auto;padding:100px 24px}
 .divider{width:100%;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.09),transparent);max-width:1100px;margin:0 auto}
-.section-badge{display:inline-block;border-radius:999px;padding:6px 18px;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:20px;font-family:'Open Sans',sans-serif}
-.section-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,4.5vw,52px);line-height:1.05;letter-spacing:-1.5px;margin-bottom:16px}
-.section-sub{color:rgba(255,255,255,0.5);font-size:15px;font-weight:300;line-height:1.7;font-family:'Open Sans',sans-serif}
-.section-hd margin-bottom:56px}
+.section-badge{display:inline-block;border-radius:999px;padding:6px 18px;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:20px}
+.section-title{font-weight:700;font-size:clamp(30px,4.5vw,52px);line-height:1.05;letter-spacing:-1.5px;margin-bottom:16px}
+.section-sub{color:rgba(255,255,255,0.5);font-size:15px;font-weight:300;line-height:1.7}
+.section-hd{margin-bottom:56px}
 
 /* ABOUT */
-.about-text p{color:rgba(255,255,255,0.62);font-size:16px;line-height:1.8;margin-bottom:16px;font-family:'Open Sans',sans-serif}
-.tag{font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.58);border:1px solid rgba(255,255,255,0.1);font-family:'Open Sans',sans-serif}
+.about-text p{color:rgba(255,255,255,0.62);font-size:16px;line-height:1.8;margin-bottom:16px}
+
+/* TAGS */
+.tag{font-size:11px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.58);border:1px solid rgba(255,255,255,0.1)}
 .tag-blue{background:rgba(74,158,255,0.1);border-color:rgba(74,158,255,0.25);color:rgba(74,158,255,0.9)}
 .tag-purple{background:rgba(167,139,250,0.1);border-color:rgba(167,139,250,0.25);color:rgba(167,139,250,0.9)}
 .tag-green{background:rgba(74,255,158,0.08);border-color:rgba(74,255,158,0.2);color:rgba(74,255,158,0.85)}
 .tag-yellow{background:rgba(255,200,74,0.1);border-color:rgba(255,200,74,0.25);color:rgba(255,200,74,0.9)}
+.tag-pink{background:rgba(255,100,130,0.1);border-color:rgba(255,100,130,0.25);color:rgba(255,150,160,0.9)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 
 /* SKILLS */
 .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.skill-card{border-radius:20px;padding:28px;transition:transform .3s, background .3s, border-color .3s;cursor:default}
-.skill-card:hover{transform:translateY(-4px);background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.2)}
+.skill-card{border-radius:20px;padding:28px;transition:transform .3s,background .3s;cursor:default}
+.skill-card:hover{transform:translateY(-4px)}
 .skill-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:18px}
 .skill-name{font-weight:700;font-size:14px;margin-bottom:8px;font-family:'Montserrat',sans-serif;letter-spacing:-.3px}
-.skill-desc{font-size:13px;color:rgba(255,255,255,0.48);line-height:1.55;margin-bottom:14px;font-family:'Open Sans',sans-serif}
+.skill-desc{font-size:13px;color:rgba(255,255,255,0.48);line-height:1.55;margin-bottom:14px}
 
-/* PREMIUM INTERACTIVE VIDEO & SOCIAL MEDIA HOVER CARDS */
-.videos-grid, .social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+/* VIDEOS */
+.videos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.video-card{border-radius:22px;overflow:hidden;transition:transform .3s}
+.video-card:hover{transform:translateY(-5px)}
+.video-embed{position:relative;padding-top:56.25%;background:#000}
+.video-embed-placeholder{height:220px}
+.video-body{padding:22px 24px}
+.video-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-weight:600}
+.video-title{font-weight:600;font-size:17px;line-height:1.25;margin-bottom:8px}
+.video-desc{font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55}
+.video-stat{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;background:rgba(74,255,158,0.08);color:rgba(74,255,158,0.85);border:1px solid rgba(74,255,158,0.18)}
 
-.interactive-card{border-radius:22px;overflow:hidden;transition:transform .4s cubic-bezier(0.16, 1, 0.3, 1), background .4s, border-color .4s, box-shadow .4s}
-.interactive-card:hover{transform:translateY(-6px);background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.22);box-shadow:0 20px 40px rgba(0,0,0,0.4), 0 0 30px rgba(74,158,255,0.05)}
-
-.video-embed{position:relative;padding-top:56.25%;background:#000;overflow:hidden}
-.video-embed img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
-.interactive-card:hover .video-embed img{transform:scale(1.03)}
-
-.play-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(6,11,22,0.25);transition:background .3s, opacity .3s}
-.play-btn-circle{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.15);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:2px solid rgba(255,255,255,0.4);display:flex;align-items:center;justify-content:center;font-size:20px;transition:transform .3s cubic-bezier(0.34, 1.56, 0.64, 1), background .3s}
-.interactive-card:hover .play-btn-circle{transform:scale(1.08);background:rgba(255,255,255,0.25);border-color:#fff}
-.video-embed.playing .play-overlay{opacity:0;pointer-events:none}
-.video-embed.playing .play-btn-circle{transform:scale(0.5)}
-
-.video-embed-placeholder{height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;position:relative;overflow:hidden}
-.video-body, .social-body{padding:22px 24px}
-.video-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-family:'Open Sans',sans-serif;font-weight:600}
-.video-title{font-family:'Montserrat',sans-serif;font-weight:600;font-size:17px;line-height:1.25;margin-bottom:8px}
-.video-desc{font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;font-family:'Open Sans',sans-serif}
-.video-stat{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;background:rgba(74,255,158,0.08);color:rgba(74,255,158,0.85);border:1px solid rgba(74,255,158,0.18);font-family:'Open Sans',sans-serif}
-
-/* CASE STUDIES */
+/* CASE */
 .case-card{border-radius:28px;overflow:hidden;margin-bottom:20px}
 .case-header{padding:40px 48px 32px;background:linear-gradient(135deg,rgba(74,158,255,0.1),rgba(167,139,250,0.08))}
-.case-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:14px;font-family:'Open Sans',sans-serif;font-weight:600}
-.case-title{font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(22px,3.5vw,34px);line-height:1.1;letter-spacing:-1px;margin-bottom:14px}
-.case-body-text{font-size:15px;color:rgba(255,255,255,0.6);line-height:1.75;max-width:680px;font-family:'Open Sans',sans-serif}
+.case-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:14px;font-weight:600}
+.case-title{font-weight:700;font-size:clamp(22px,3.5vw,34px);line-height:1.1;letter-spacing:-1px;margin-bottom:14px}
+.case-body-text{font-size:15px;color:rgba(255,255,255,0.6);line-height:1.75;max-width:680px}
 .case-content{padding:40px 48px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
-.case-col-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.32);margin-bottom:14px;font-weight:600;font-family:'Open Sans',sans-serif}
-.case-point{display:flex;gap:10px;margin-bottom:12px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.5;font-family:'Open Sans',sans-serif}
+.case-col-title{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.32);margin-bottom:14px;font-weight:600}
+.case-point{display:flex;gap:10px;margin-bottom:12px;font-size:14px;color:rgba(255,255,255,0.65);line-height:1.5}
 .case-dot{width:5px;height:5px;border-radius:50%;margin-top:8px;flex-shrink:0}
 .case-metrics{display:flex;flex-direction:column;gap:16px}
-.case-metric-val{font-family:'Montserrat',sans-serif;font-weight:700;font-size:34px;line-height:1;letter-spacing:-1px}
-.case-metric-label{font-size:12px;color:rgba(255,255,255,0.38);margin-top:3px;font-family:'Open Sans',sans-serif}
+.case-metric-val{font-weight:700;font-size:34px;line-height:1;letter-spacing:-1px}
+.case-metric-label{font-size:12px;color:rgba(255,255,255,0.38);margin-top:3px}
 .case-footer{padding:24px 48px;border-top:1px solid rgba(255,255,255,0.07);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.grad-text{-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.mini-stats{padding:0 48px 40px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.mini-stat{border-radius:16px;padding:18px 10px;text-align:center;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08)}
+.mini-stat-val{font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.5px;line-height:1.1}
+.mini-stat-label{font-size:11px;color:rgba(255,255,255,0.4);margin-top:6px;line-height:1.35}
+.standout{padding:0 48px 36px}
+
+/* SOCIAL */
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:48px}
+.stat-box{border-radius:18px;padding:28px 16px;text-align:center}
+.stat-big{font-family:'Montserrat',sans-serif;font-weight:700;font-size:36px;letter-spacing:-1.5px;background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-cap{font-size:12px;color:rgba(255,255,255,0.42);margin-top:6px}
+.post-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.post-card{border-radius:22px;overflow:hidden;transition:transform .3s}
+.post-card:hover{transform:translateY(-5px)}
+.post-cover{height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center}
+.post-cover-title{font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px}
+.post-cover-sub{font-size:12px;color:rgba(255,255,255,0.5)}
+.post-body{padding:22px 24px}
+.post-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-weight:600}
+.post-title{font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;margin-bottom:8px}
+.post-desc{font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;margin-bottom:16px}
 
 /* CONTACT */
 .contact-wrap{text-align:center;padding:80px 24px 60px;max-width:680px;margin:0 auto}
 
 /* FOOTER */
-footer{border-top:1px solid rgba(255,255,255,0.06);padding:28px 24px;display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;font-size:13px;color:rgba(255,255,255,0.28);font-family:'Open Sans',sans-serif}
+footer{border-top:1px solid rgba(255,255,255,0.06);padding:28px 24px;display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;font-size:13px;color:rgba(255,255,255,0.28)}
 footer a{color:rgba(255,255,255,0.28);text-decoration:none;transition:color .2s}
 footer a:hover{color:rgba(255,255,255,0.7)}
 
-/* VIEWPORT REVEAL SCROLL ANIMATIONS */
+/* REVEAL */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
@@ -154,7 +139,9 @@ footer a:hover{color:rgba(255,255,255,0.7)}
   nav .nav-links{display:none}
   nav{width:calc(100% - 24px);padding:10px 16px}
   .case-content{grid-template-columns:1fr}
-  .case-header,.case-content,.case-footer{padding:28px 24px}
+  .case-header,.case-content,.case-footer,.standout{padding-left:24px;padding-right:24px}
+  .mini-stats{padding:0 24px 32px;grid-template-columns:repeat(2,1fr)}
+  .stats-row{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -167,8 +154,8 @@ footer a:hover{color:rgba(255,255,255,0.7)}
     <a href="#about" class="nav-link">About</a>
     <a href="#skills" class="nav-link">Skills</a>
     <a href="#work" class="nav-link">Work</a>
-    <a href="#social" class="nav-link">Social</a>
     <a href="#case-study" class="nav-link">Case Studies</a>
+    <a href="#social" class="nav-link">Social</a>
     <a href="#contact" class="btn-white" style="padding:8px 20px;font-size:13px">Contact ↗</a>
   </div>
 </nav>
@@ -179,11 +166,7 @@ footer a:hover{color:rgba(255,255,255,0.7)}
     <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260418_115655_b4d9cd77-feed-43cd-a198-af78ebdf1f7a.mp4" type="video/mp4"/>
   </video>
   <div class="hero-overlay"></div>
-  
-  <div class="hero-title-container reveal">
-    <h1>B2B Marketing that drives <span id="hero-cycle">real growth.</span></h1>
-  </div>
-  
+  <h1 class="reveal d1" id="hero-headline">B2B Marketing that<br>drives <em id="hero-cycle" style="font-style:normal"></em></h1>
   <p class="hero-sub reveal d2">AI-driven strategies and high-impact content that create demand, connection, and brand authority.</p>
   <div class="hero-btns reveal d2">
     <a href="#work" class="btn-white">See My Work ↗</a>
@@ -198,19 +181,18 @@ footer a:hover{color:rgba(255,255,255,0.7)}
 <div class="divider"></div>
 
 <!-- ABOUT -->
-<section id="about" class="wrap">
+<div class="wrap" id="about">
   <div class="about-text reveal" style="max-width:680px">
     <div class="section-badge glass">About Me</div>
     <h2 class="section-title">Strategy meets storytelling.</h2>
     <p>Strategic B2B marketing professional with 6+ years of experience driving demand through high-impact content, marketing operations, and innovative AI workflows.</p>
     <p>I specialize in translating complex technical products - from cybersecurity to medical devices - into high-converting marketing assets that create demand, connection, and brand authority.</p>
   </div>
-</section>
-
+</div>
 <div class="divider"></div>
 
 <!-- SKILLS -->
-<section id="skills" class="wrap">
+<div class="wrap" id="skills">
   <div class="section-hd reveal">
     <div class="section-badge glass">Skills & Tools</div>
     <h2 class="section-title">The full marketing stack.</h2>
@@ -257,28 +239,27 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       <div class="skill-icon" style="background:rgba(255,100,130,0.12)">📄</div>
       <div class="skill-name">Sales Enablement</div>
       <div class="skill-desc">Case studies, presentations, whitepapers, and battle cards that accelerate sales cycles and support global stakeholders</div>
-      <div class="tags"><span class="tag" style="background:rgba(255,100,130,0.1);border-color:rgba(255,100,130,0.25);color:rgba(255,150,160,0.9)">Case Studies</span><span class="tag" style="background:rgba(255,100,130,0.1);border-color:rgba(255,100,130,0.25);color:rgba(255,150,160,0.9)">Whitepapers</span><span class="tag" style="background:rgba(255,100,130,0.1);border-color:rgba(255,100,130,0.25);color:rgba(255,150,160,0.9)">Decks</span></div>
+      <div class="tags"><span class="tag tag-pink">Case Studies</span><span class="tag tag-pink">Whitepapers</span><span class="tag tag-pink">Decks</span></div>
     </div>
 
   </div>
-</section>
-
+</div>
 <div class="divider"></div>
 
 <!-- WORK / VIDEOS -->
-<section id="work" class="wrap">
+<div class="wrap" id="work">
   <div class="section-hd reveal">
     <div class="section-badge glass">Selected Work</div>
     <h2 class="section-title">Content that performs.</h2>
-    <p class="section-sub">Videos I produced, directed, and edited - from medical tech to viral military campaigns.</p>
+    <p class="section-sub">Videos I produced, directed, and edited - from medical tech to viral military and election campaigns.</p>
   </div>
   <div class="videos-grid">
 
-    <div class="interactive-card glass reveal">
-      <div class="video-embed" id="yt1" onclick="loadYT(this,'Zq1vsIx6Zoo')">
-        <img src="https://img.youtube.com/vi/Zq1vsIx6Zoo/hqdefault.jpg"/>
-        <div class="play-overlay">
-          <div class="play-btn-circle">▶</div>
+    <div class="video-card glass reveal">
+      <div class="video-embed" onclick="loadYT(this,'Zq1vsIx6Zoo')" style="cursor:pointer">
+        <img src="https://img.youtube.com/vi/Zq1vsIx6Zoo/hqdefault.jpg" alt="IceCure testimonial video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"/>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3)">
+          <div style="width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.2);border:2px solid rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-size:22px">▶</div>
         </div>
       </div>
       <div class="video-body">
@@ -289,11 +270,11 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       </div>
     </div>
 
-    <div class="interactive-card glass reveal d1">
-      <div class="video-embed" id="yt2" onclick="loadYT(this,'TMFCem1EfRQ')">
-        <img src="https://img.youtube.com/vi/TMFCem1EfRQ/hqdefault.jpg"/>
-        <div class="play-overlay">
-          <div class="play-btn-circle">▶</div>
+    <div class="video-card glass reveal d1">
+      <div class="video-embed" onclick="loadYT(this,'TMFCem1EfRQ')" style="cursor:pointer">
+        <img src="https://img.youtube.com/vi/TMFCem1EfRQ/hqdefault.jpg" alt="IceCure technology explainer video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"/>
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3)">
+          <div style="width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,0.2);border:2px solid rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-size:22px">▶</div>
         </div>
       </div>
       <div class="video-body">
@@ -304,14 +285,14 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       </div>
     </div>
 
-    <div class="interactive-card glass reveal d2">
+    <div class="video-card glass reveal d2">
       <a href="https://www.facebook.com/share/v/18KY9JDoDH/" target="_blank" style="text-decoration:none;display:block">
-        <div class="video-embed-placeholder" style="background:linear-gradient(135deg,rgba(74,158,255,0.15),rgba(167,139,250,0.1))">
+        <div class="video-embed-placeholder" style="background:linear-gradient(135deg,rgba(74,158,255,0.15),rgba(167,139,250,0.1));position:relative;overflow:hidden;cursor:pointer">
           <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;text-align:center">
-            <div class="play-btn-circle">▶</div>
-            <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#fff;margin-top:4px">IDF Rosh Hashana Video</div>
-            <div style="font-size:12px;color:rgba(255,255,255,0.55);font-family:'Open Sans',sans-serif">#3 most-watched video in Israel · 2M+ views</div>
-            <div style="font-size:11px;color:rgba(255,255,255,0.35);font-family:'Open Sans',sans-serif;border:1px solid rgba(255,255,255,0.2);padding:4px 12px;border-radius:999px">Watch on Facebook ↗</div>
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:22px;border:2px solid rgba(255,255,255,0.3);color:#fff">▶</div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#fff">IDF Rosh Hashana Video</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.55)">#3 most-watched video in Israel · 2M+ views</div>
+            <div style="font-size:11px;color:rgba(255,255,255,0.35);border:1px solid rgba(255,255,255,0.2);padding:4px 12px;border-radius:999px">Watch on Facebook ↗</div>
           </div>
         </div>
       </a>
@@ -323,14 +304,14 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       </div>
     </div>
 
-    <div class="interactive-card glass reveal d3">
+    <div class="video-card glass reveal d3">
       <a href="https://www.tiktok.com/@israeli_air_force/video/7319960942622543112" target="_blank" style="text-decoration:none;display:block">
-        <div class="video-embed-placeholder" style="background:linear-gradient(135deg,rgba(255,100,80,0.15),rgba(255,180,50,0.1))">
+        <div class="video-embed-placeholder" style="background:linear-gradient(135deg,rgba(255,100,80,0.15),rgba(255,180,50,0.1));position:relative;overflow:hidden;cursor:pointer">
           <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;text-align:center">
-            <div class="play-btn-circle">▶</div>
-            <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#fff;margin-top:4px">IAF Reserve Soldiers</div>
-            <div style="font-size:12px;color:rgba(255,255,255,0.55);font-family:'Open Sans',sans-serif">Israeli Air Force TikTok · Reserve duty production</div>
-            <div style="font-size:11px;color:rgba(255,255,255,0.35);font-family:'Open Sans',sans-serif;border:1px solid rgba(255,255,255,0.2);padding:4px 12px;border-radius:999px">Watch on TikTok ↗</div>
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:22px;border:2px solid rgba(255,255,255,0.3);color:#fff">▶</div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#fff">IAF Reserve Soldiers</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.55)">Israeli Air Force TikTok · Reserve duty production</div>
+            <div style="font-size:11px;color:rgba(255,255,255,0.35);border:1px solid rgba(255,255,255,0.2);padding:4px 12px;border-radius:999px">Watch on TikTok ↗</div>
           </div>
         </div>
       </a>
@@ -342,118 +323,92 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       </div>
     </div>
 
-  </div>
-</section>
+    <div class="video-card glass reveal d4">
+      <a href="https://www.instagram.com/share/DpLlJJ3qr" target="_blank" style="text-decoration:none;display:block">
+        <div class="video-embed-placeholder" style="background:linear-gradient(135deg,rgba(255,100,180,0.18),rgba(167,139,250,0.12));position:relative;overflow:hidden;cursor:pointer">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;text-align:center">
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:22px;border:2px solid rgba(255,255,255,0.3);color:#fff">▶</div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#fff">Eisenkot in Jerusalem</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.55)">Tisha B'Av speech · Instagram Reel</div>
+            <div style="font-size:11px;color:rgba(255,255,255,0.35);border:1px solid rgba(255,255,255,0.2);padding:4px 12px;border-radius:999px">Watch on Instagram ↗</div>
+          </div>
+        </div>
+      </a>
+      <div class="video-body">
+        <div class="video-label">Yashar! With Eisenkot - Reel</div>
+        <div class="video-title">Tisha B'Av in Jerusalem</div>
+        <div class="video-desc">Edited a short-form reel from Gadi Eisenkot's address in Jerusalem on Tisha B'Av, built for social-first viewing.</div>
+        <div class="video-stat">🎬 Edited by me</div>
+      </div>
+    </div>
 
-<div class="divider"></div>
+    <div class="video-card glass reveal">
+      <a href="https://www.facebook.com/reel/2295640071263163" target="_blank" style="text-decoration:none;display:block">
+        <div class="video-embed-placeholder" style="background:linear-gradient(135deg,rgba(74,158,255,0.18),rgba(74,255,158,0.1));position:relative;overflow:hidden;cursor:pointer">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;text-align:center">
+            <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:22px;border:2px solid rgba(255,255,255,0.3);color:#fff">▶</div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;color:#fff">Eisenkot on Solidarity</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.55)">Facebook Reel</div>
+            <div style="font-size:11px;color:rgba(255,255,255,0.35);border:1px solid rgba(255,255,255,0.2);padding:4px 12px;border-radius:999px">Watch on Facebook ↗</div>
+          </div>
+        </div>
+      </a>
+      <div class="video-body">
+        <div class="video-label">Yashar! With Eisenkot - Reel</div>
+        <div class="video-title">A Message of Solidarity</div>
+        <div class="video-desc">Edited a short-form reel of Gadi Eisenkot speaking about solidarity, cut to land the message quickly in the feed.</div>
+        <div class="video-stat">🎬 Edited by me</div>
+      </div>
+    </div>
 
-<!-- SOCIAL MEDIA -->
-<section id="social" class="wrap">
-  <div class="section-hd reveal">
-    <div class="section-badge glass">Social Media</div>
-    <h2 class="section-title">Organic growth that outperforms.</h2>
-    <p class="section-sub">Growing IceCure Medical's LinkedIn from 7K to 12K followers - 71% growth in under 3 years, with 10% avg. engagement rate and 6% CTR, significantly outperforming industry benchmarks.</p>
   </div>
-  <!-- Stats row -->
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:48px" class="reveal">
-    <div class="glass" style="border-radius:18px;padding:28px 16px;text-align:center">
-      <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:36px;letter-spacing:-1.5px;background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">71%</div>
-      <div style="font-size:12px;color:rgba(255,255,255,0.42);margin-top:6px;font-family:'Open Sans',sans-serif">LinkedIn follower growth</div>
-    </div>
-    <div class="glass" style="border-radius:18px;padding:28px 16px;text-align:center">
-      <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:36px;letter-spacing:-1.5px;background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">10%</div>
-      <div style="font-size:12px;color:rgba(255,255,255,0.42);margin-top:6px;font-family:'Open Sans',sans-serif">Avg. engagement rate</div>
-    </div>
-    <div class="glass" style="border-radius:18px;padding:28px 16px;text-align:center">
-      <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:36px;letter-spacing:-1.5px;background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">6%</div>
-      <div style="font-size:12px;color:rgba(255,255,255,0.42);margin-top:6px;font-family:'Open Sans',sans-serif">CTR (vs ~2% benchmark)</div>
-    </div>
-    <div class="glass" style="border-radius:18px;padding:28px 16px;text-align:center">
-      <div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:36px;letter-spacing:-1.5px;background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">300%</div>
-      <div style="font-size:12px;color:rgba(255,255,255,0.42);margin-top:6px;font-family:'Open Sans',sans-serif">Instagram growth</div>
-    </div>
-  </div>
-  <!-- Post examples grid -->
-  <div class="social-grid">
-    <div class="interactive-card glass reveal">
-      <div style="height:160px;background:linear-gradient(135deg,rgba(10,102,194,0.35),rgba(74,158,255,0.15));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
-        <div style="font-size:32px">📊</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px">LinkedIn Carousel</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.5);font-family:'Open Sans',sans-serif">The Science Behind Cryoablation</div>
-      </div>
-      <div class="social-body">
-        <div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-family:'Open Sans',sans-serif;font-weight:600">IceCure Medical - LinkedIn</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;margin-bottom:8px">Educational Carousel Post</div>
-        <div style="font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;font-family:'Open Sans',sans-serif;margin-bottom:16px">Translated complex cryoablation science into an engaging, swipeable carousel for HCPs and patients - driving high organic reach and engagement.</div>
-        <a href="https://www.linkedin.com/posts/icecure-medical_the-science-behind-cryoablation-activity-7082629254403751937-rxwh/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
-      </div>
-    </div>
-    <div class="interactive-card glass reveal d1">
-      <div style="height:160px;background:linear-gradient(135deg,rgba(167,139,250,0.25),rgba(74,158,255,0.12));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
-        <div style="font-size:32px">✍️</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px">Thought Leadership Ghostwriting</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.5);font-family:'Open Sans',sans-serif">CEO Voice - IceCure Medical</div>
-      </div>
-      <div class="social-body">
-        <div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-family:'Open Sans',sans-serif;font-weight:600">Executive LinkedIn - Ghostwriting</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;margin-bottom:8px">CEO Thought Leadership Post</div>
-        <div style="font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;font-family:'Open Sans',sans-serif;margin-bottom:16px">Ghostwrote a powerful thought leadership post for IceCure's CEO, amplifying the company's voice on a sensitive, high-stakes topic to build brand trust and executive authority.</div>
-        <a href="https://www.linkedin.com/posts/eyal-shamir_standwithisrael-israelunderattack-activity-7117088569235550208-FPEN/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
-      </div>
-    </div>
-    <div class="interactive-card glass reveal d2">
-      <div style="height:160px;background:linear-gradient(135deg,rgba(255,100,180,0.2),rgba(167,139,250,0.15));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
-        <div style="font-size:32px">💜</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px">Employee Spotlight</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.5);font-family:'Open Sans',sans-serif">Women's Day - IceCure Medical</div>
-      </div>
-      <div class="social-body">
-        <div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-family:'Open Sans',sans-serif;font-weight:600">Employer Branding - LinkedIn</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;margin-bottom:8px">Women's Day Employee Feature</div>
-        <div style="font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;font-family:'Open Sans',sans-serif;margin-bottom:16px">Wrote and conducted interviews with employees for a Women's Day spotlight - humanizing the brand and driving employer branding through authentic storytelling.</div>
-        <a href="https://www.linkedin.com/posts/eyal-shamir_womensday-activity-7171855304199024642-gp28/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
-      </div>
-    </div>
-    <div class="interactive-card glass reveal d3">
-      <div style="height:160px;background:linear-gradient(135deg,rgba(255,100,80,0.2),rgba(255,180,50,0.12));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
-        <div style="font-size:32px">🎬</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px">Instagram Reel</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.5);font-family:'Open Sans',sans-serif">TV Celebrity Interview - Awareness</div>
-      </div>
-      <div class="social-body">
-        <div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-family:'Open Sans',sans-serif;font-weight:600">IceCure Medical - Instagram</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;margin-bottom:8px">Israeli TV Star Patient Interview</div>
-        <div style="font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;font-family:'Open Sans',sans-serif;margin-bottom:16px">Leveraged an interview with an Israeli TV celebrity who was treated with IceCure's technology - driving brand awareness through authentic influencer-style content on Instagram.</div>
-        <a href="https://www.instagram.com/reel/DCPeyh8MBwQ/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Reel ↗</a>
-      </div>
-    </div>
-    <div class="interactive-card glass reveal d4">
-      <div style="height:160px;background:linear-gradient(135deg,rgba(74,158,255,0.2),rgba(74,255,158,0.1));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center">
-        <div style="font-size:32px">🏢</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px">Employer Branding</div>
-        <div style="font-size:12px;color:rgba(255,255,255,0.5);font-family:'Open Sans',sans-serif">Kids Day - Facebook</div>
-      </div>
-      <div class="social-body">
-        <div style="font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:8px;font-family:'Open Sans',sans-serif;font-weight:600">IceCure Medical - Facebook</div>
-        <div style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:16px;margin-bottom:8px">Employee Kids Day - Culture Post</div>
-        <div style="font-size:13px;color:rgba(255,255,255,0.52);line-height:1.55;font-family:'Open Sans',sans-serif;margin-bottom:16px">Created a bilingual employer branding post showcasing IceCure's culture through a fun kids' day event - positioning the company as a great place to work and attracting talent.</div>
-        <a href="https://www.facebook.com/IceCureMedical/posts/pfbid02JuNh42pH1GTTf7KyKfLHxXXjXboX4RYC8WsSw7Wf9fWMRWMBUxZfngb2LsT8VgaFl" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
+</div>
 <div class="divider"></div>
 
 <!-- CASE STUDIES -->
-<section id="case-study" class="wrap">
+<div class="wrap" id="case-study">
   <div class="section-hd reveal">
     <div class="section-badge glass">Case Studies</div>
     <h2 class="section-title">From complexity to results.</h2>
-    <p class="section-sub">Turning technical data into global marketing assets that close deals.</p>
+    <p class="section-sub">Turning technical data and fast-moving campaigns into assets that move people.</p>
   </div>
 
-  <!-- Case 1: IceCure -->
+  <!-- Case 1: Election campaign -->
+  <div class="case-card glass reveal">
+    <div class="case-header" style="background:linear-gradient(135deg,rgba(74,255,158,0.08),rgba(74,158,255,0.1))">
+      <div class="case-label">Yashar! With Eisenkot - National Election Campaign - Jul-Nov 2026</div>
+      <h3 class="case-title">Scaling High-Velocity Campaign Operations, YouTube & Email Growth</h3>
+      <p class="case-body-text">I worked as Marketing Operations and Content Manager for Yashar! With Eisenkot's election campaign. I launched the party's YouTube channel and email marketing from zero, ran high-volume email outreach to ~300,000 contacts under strict election timelines, and kept Communications and Field Operations aligned at peak speed. I also edited viral social media videos.</p>
+    </div>
+    <div class="case-content">
+      <div>
+        <div class="case-col-title">Challenge</div>
+        <div class="case-point"><div class="case-dot" style="background:#4a9eff"></div><div>Launch a YouTube channel and email marketing from zero on a fixed election clock</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#4a9eff"></div><div>Coordinate high-volume email outreach to ~300,000 contacts</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#4a9eff"></div><div>Streamline supporter distribution across social networks</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#4a9eff"></div><div>Align Communications with Field Operations during peak weeks</div></div>
+      </div>
+      <div>
+        <div class="case-col-title">Execution</div>
+        <div class="case-point"><div class="case-dot" style="background:#a78bfa"></div><div>Built the channel 0-to-1: visual identity, SEO/GEO optimization, publishing workflows, and packaging of long-form interviews, speeches, and viral clips</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#a78bfa"></div><div>Launched email marketing from zero and ran segmented campaigns - 2.02M+ sends with focused CTAs and strict list hygiene</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#a78bfa"></div><div>Edited viral social media videos and reels for the campaign</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#a78bfa"></div><div>Owned SoSha sharing toolkits and Canva assets for social, emails, and live conferences</div></div>
+        <div class="case-point"><div class="case-dot" style="background:#a78bfa"></div><div>Acted as the operational bridge between Communications and Field teams</div></div>
+      </div>
+      <div>
+        <div class="case-col-title">Impact</div>
+        <div class="case-metrics">
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#4aff9e,#4a9eff)">29.6M</div><div class="case-metric-label">Total YouTube views (1.05M organic, 28.6M paid)</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#a78bfa,#4a9eff)">5.91%</div><div class="case-metric-label">Organic thumbnail CTR across 4.3M impressions</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#4a9eff,#a78bfa)">24.88%</div><div class="case-metric-label">Email CTOR, over 3.6x industry benchmark</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Case 2: IceCure -->
   <div class="case-card glass reveal">
     <div class="case-header">
       <div class="case-label">IceCure Medical - Clinical Case Study - CHU de Nimes</div>
@@ -476,19 +431,19 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       <div>
         <div class="case-col-title">Results</div>
         <div class="case-metrics">
-          <div><div class="case-metric-val" style="background:linear-gradient(135deg,#4aff9e,#4a9eff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Global</div><div class="case-metric-label">Distribution across HCP channels</div></div>
-          <div><div class="case-metric-val" style="background:linear-gradient(135deg,#a78bfa,#4a9eff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">KOL</div><div class="case-metric-label">Endorsed by CHU de Nimes physicians</div></div>
-          <div><div class="case-metric-val" style="background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Sales</div><div class="case-metric-label">Key asset in accelerating sales cycles</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#4aff9e,#4a9eff)">Global</div><div class="case-metric-label">Distribution across HCP channels</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#a78bfa,#4a9eff)">KOL</div><div class="case-metric-label">Endorsed by CHU de Nimes physicians</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#4a9eff,#a78bfa)">Sales</div><div class="case-metric-label">Key asset in accelerating sales cycles</div></div>
         </div>
       </div>
     </div>
     <div class="case-footer">
       <a href="https://www.icecure-medical.com/wp-content/uploads/2024/10/DMS-20461-Rev.-B-ROW-CHU-de-Nimes-MSK-Pain-Palliation-Web.pdf" target="_blank" class="btn-glass" style="font-size:13px;padding:10px 22px">View Full Case Study PDF ↗</a>
-      <span style="font-size:13px;color:rgba(255,255,255,0.3);font-family:'Open Sans',sans-serif">IceCure Medical · CHU de Nimes · MSK Pain Palliation</span>
+      <span style="font-size:13px;color:rgba(255,255,255,0.3)">IceCure Medical · CHU de Nimes · MSK Pain Palliation</span>
     </div>
   </div>
 
-  <!-- Case 2: ARMO -->
+  <!-- Case 3: ARMO -->
   <div class="case-card glass reveal">
     <div class="case-header" style="background:linear-gradient(135deg,rgba(167,139,250,0.1),rgba(74,158,255,0.07))">
       <div class="case-label">ARMO - GEO-Optimized Technical Content</div>
@@ -505,32 +460,122 @@ footer a:hover{color:rgba(255,255,255,0.7)}
       <div>
         <div class="case-col-title">Impact</div>
         <div class="case-metrics">
-          <div><div class="case-metric-val" style="background:linear-gradient(135deg,#a78bfa,#4a9eff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">+34%</div><div class="case-metric-label">GEO citation rate increase</div></div>
-          <div><div class="case-metric-val" style="background:linear-gradient(135deg,#4a9eff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">AI-first</div><div class="case-metric-label">Content optimized for LLM discoverability</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#a78bfa,#4a9eff)">+34%</div><div class="case-metric-label">GEO citation rate increase</div></div>
+          <div><div class="case-metric-val grad-text" style="background-image:linear-gradient(135deg,#4a9eff,#a78bfa)">AI-first</div><div class="case-metric-label">Content optimized for LLM discoverability</div></div>
         </div>
       </div>
     </div>
     <div class="case-footer">
       <a href="https://www.armosec.io/blog/application-security-tools/" target="_blank" class="btn-glass" style="font-size:13px;padding:10px 22px">Read the Blog Post ↗</a>
-      <span style="font-size:13px;color:rgba(255,255,255,0.3);font-family:'Open Sans',sans-serif">ARMO · Cybersecurity · GEO Strategy</span>
+      <span style="font-size:13px;color:rgba(255,255,255,0.3)">ARMO · Cybersecurity · GEO Strategy</span>
     </div>
   </div>
-</section>
+</div>
+<div class="divider"></div>
 
+<!-- SOCIAL MEDIA -->
+<div class="wrap" id="social">
+  <div class="section-hd reveal">
+    <div class="section-badge glass">Social Media</div>
+    <h2 class="section-title">Organic growth that outperforms.</h2>
+    <p class="section-sub">Growing IceCure Medical's LinkedIn from 7K to 12K followers - 71% growth in under 3 years, with 10% avg. engagement rate and 6% CTR, significantly outperforming industry benchmarks.</p>
+  </div>
+
+  <div class="stats-row reveal">
+    <div class="glass stat-box"><div class="stat-big">71%</div><div class="stat-cap">LinkedIn follower growth</div></div>
+    <div class="glass stat-box"><div class="stat-big">10%</div><div class="stat-cap">Avg. engagement rate</div></div>
+    <div class="glass stat-box"><div class="stat-big">6%</div><div class="stat-cap">CTR (vs ~2% benchmark)</div></div>
+    <div class="glass stat-box"><div class="stat-big">300%</div><div class="stat-cap">Instagram growth</div></div>
+  </div>
+
+  <div class="post-grid">
+
+    <div class="glass post-card reveal">
+      <div class="post-cover" style="background:linear-gradient(135deg,rgba(10,102,194,0.35),rgba(74,158,255,0.15))">
+        <div style="font-size:32px">📊</div>
+        <div class="post-cover-title">LinkedIn Carousel</div>
+        <div class="post-cover-sub">The Science Behind Cryoablation</div>
+      </div>
+      <div class="post-body">
+        <div class="post-label">IceCure Medical - LinkedIn</div>
+        <div class="post-title">Educational Carousel Post</div>
+        <div class="post-desc">Translated complex cryoablation science into an engaging, swipeable carousel for HCPs and patients - driving high organic reach and engagement.</div>
+        <a href="https://www.linkedin.com/posts/icecure-medical_the-science-behind-cryoablation-activity-7082629254403751937-rxwh/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
+      </div>
+    </div>
+
+    <div class="glass post-card reveal d1">
+      <div class="post-cover" style="background:linear-gradient(135deg,rgba(167,139,250,0.25),rgba(74,158,255,0.12))">
+        <div style="font-size:32px">✍️</div>
+        <div class="post-cover-title">Thought Leadership Ghostwriting</div>
+        <div class="post-cover-sub">CEO Voice - IceCure Medical</div>
+      </div>
+      <div class="post-body">
+        <div class="post-label">Executive LinkedIn - Ghostwriting</div>
+        <div class="post-title">CEO Thought Leadership Post</div>
+        <div class="post-desc">Ghostwrote a powerful thought leadership post for IceCure's CEO, amplifying the company's voice on a sensitive, high-stakes topic to build brand trust and executive authority.</div>
+        <a href="https://www.linkedin.com/posts/eyal-shamir_standwithisrael-israelunderattack-activity-7117088569235550208-FPEN/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
+      </div>
+    </div>
+
+    <div class="glass post-card reveal d2">
+      <div class="post-cover" style="background:linear-gradient(135deg,rgba(255,100,180,0.2),rgba(167,139,250,0.15))">
+        <div style="font-size:32px">💜</div>
+        <div class="post-cover-title">Employee Spotlight</div>
+        <div class="post-cover-sub">Women's Day - IceCure Medical</div>
+      </div>
+      <div class="post-body">
+        <div class="post-label">Employer Branding - LinkedIn</div>
+        <div class="post-title">Women's Day Employee Feature</div>
+        <div class="post-desc">Wrote and conducted interviews with employees for a Women's Day spotlight - humanizing the brand and driving employer branding through authentic storytelling.</div>
+        <a href="https://www.linkedin.com/posts/eyal-shamir_womensday-activity-7171855304199024642-gp28/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
+      </div>
+    </div>
+
+    <div class="glass post-card reveal d3">
+      <div class="post-cover" style="background:linear-gradient(135deg,rgba(255,100,80,0.2),rgba(255,180,50,0.12))">
+        <div style="font-size:32px">🎬</div>
+        <div class="post-cover-title">Instagram Reel</div>
+        <div class="post-cover-sub">TV Celebrity Interview - Awareness</div>
+      </div>
+      <div class="post-body">
+        <div class="post-label">IceCure Medical - Instagram</div>
+        <div class="post-title">Israeli TV Star Patient Interview</div>
+        <div class="post-desc">Leveraged an interview with an Israeli TV celebrity who was treated with IceCure's technology - driving brand awareness through authentic influencer-style content on Instagram.</div>
+        <a href="https://www.instagram.com/reel/DCPeyh8MBwQ/" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Reel ↗</a>
+      </div>
+    </div>
+
+    <div class="glass post-card reveal d4">
+      <div class="post-cover" style="background:linear-gradient(135deg,rgba(74,158,255,0.2),rgba(74,255,158,0.1))">
+        <div style="font-size:32px">🏢</div>
+        <div class="post-cover-title">Employer Branding</div>
+        <div class="post-cover-sub">Kids Day - Facebook</div>
+      </div>
+      <div class="post-body">
+        <div class="post-label">IceCure Medical - Facebook</div>
+        <div class="post-title">Employee Kids Day - Culture Post</div>
+        <div class="post-desc">Created a bilingual employer branding post showcasing IceCure's culture through a fun kids' day event - positioning the company as a great place to work and attracting talent.</div>
+        <a href="https://www.facebook.com/IceCureMedical/posts/pfbid02JuNh42pH1GTTf7KyKfLHxXXjXboX4RYC8WsSw7Wf9fWMRWMBUxZfngb2LsT8VgaFl" target="_blank" class="btn-glass" style="font-size:12px;padding:8px 16px">View Post ↗</a>
+      </div>
+    </div>
+
+  </div>
+</div>
 <div class="divider"></div>
 
 <!-- CONTACT -->
-<section id="contact">
+<div id="contact">
   <div class="contact-wrap reveal">
     <h2 class="section-title">Let's Talk!</h2>
-    <p style="color:rgba(255,255,255,0.52);font-size:16px;line-height:1.75;margin-top:16px;font-family:'Open Sans',sans-serif">I'm looking for my next challenge - a team where marketing truly drives growth. If that sounds like you, let's talk.</p>
+    <p style="color:rgba(255,255,255,0.52);font-size:16px;line-height:1.75;margin-top:16px">I'm looking for my next challenge - a team where marketing truly drives growth. If that sounds like you, let's talk.</p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px">
       <a href="mailto:morarieli.video@gmail.com" class="btn-white">✉️ Send an Email</a>
       <a href="tel:+972542217173" class="btn-glass">📞 Call Me</a>
     </div>
-    <p style="margin-top:28px;font-size:13px;color:rgba(255,255,255,0.28);font-family:'Open Sans',sans-serif">Israel · Native English & Hebrew · +972 54 221 7173</p>
+    <p style="margin-top:28px;font-size:13px;color:rgba(255,255,255,0.28)">Israel · Native English & Hebrew · +972 54 221 7173</p>
   </div>
-</section>
+</div>
 
 <!-- FOOTER -->
 <footer>
@@ -542,65 +587,31 @@ footer a:hover{color:rgba(255,255,255,0.7)}
 </footer>
 
 <script>
-// Content Viewport Entry Observer (Fade in on scroll)
-const obs=new IntersectionObserver(e=>{
-  e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible')})
-},{threshold:.1});
+const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible')})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 
-// Interactive Video Layer Spawner (YT Iframe Injector)
 function loadYT(el,id){
-  el.classList.add('playing');
-  setTimeout(() => {
-    el.innerHTML=`<iframe style="position:absolute;inset:0;width:100%;height:100%;border:none" src="https://www.youtube.com/embed/${id}?autoplay=1" allow="autoplay;encrypted-media" allowfullscreen></iframe>`;
-  }, 200);
+  el.innerHTML='<iframe style="position:absolute;inset:0;width:100%;height:100%;border:none" src="https://www.youtube.com/embed/'+id+'?autoplay=1" allow="autoplay;encrypted-media" allowfullscreen></iframe>';
 }
 
-// Optimized Hero Text Cross-Dissolve Cycle Engine
+// Hero cycling words
 const words=['real growth.','demand.','brand authority.','connection.','results.'];
 let wi=0;
 const cyc=document.getElementById('hero-cycle');
-
-function cycleText() {
-  // 1. Smoothly fade out and blur slightly
-  cyc.classList.add('hero-word-hidden');
-  
-  // 2. Wait for fade-out transition to finish, then swap content
-  setTimeout(() => {
-    wi = (wi + 1) % words.length;
-    cyc.textContent = words[wi];
-    
-    // 3. Smoothly fade back into view
-    cyc.classList.remove('hero-word-hidden');
-  }, 400); // Matches the 0.4s CSS transition time
+function typeWord(word){
+  cyc.classList.remove('hero-word-out');
+  cyc.classList.add('hero-word-in');
+  cyc.textContent=word;
+  cyc.addEventListener('animationend',function(){cyc.classList.remove('hero-word-in')},{once:true});
 }
-
-// Initial cycle initiation
-setInterval(cycleText, 2600);
-
-// Scrollspy Tracking Engine
-const sections = document.querySelectorAll('section, #hero');
-const navLinks = document.querySelectorAll('.nav-link');
-
-window.addEventListener('scroll', () => {
-  let currentId = '';
-  const scrollPosition = window.scrollY + 160;
-
-  sections.forEach(section => {
-    const sectionTop = section.offsetTop;
-    const sectionHeight = section.offsetHeight;
-    if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-      currentId = section.getAttribute('id');
-    }
-  });
-
-  navLinks.forEach(link => {
-    link.classList.remove('active');
-    if (link.getAttribute('href') === `#${currentId}`) {
-      link.classList.add('active');
-    }
-  });
-});
+function nextWord(){
+  cyc.classList.add('hero-word-out');
+  cyc.addEventListener('animationend',function(){
+    wi=(wi+1)%words.length;
+    typeWord(words[wi]);
+  },{once:true});
+}
+if(cyc){setTimeout(function(){typeWord(words[0]);setInterval(nextWord,2200)},1400);}
 </script>
 </body>
 </html>
